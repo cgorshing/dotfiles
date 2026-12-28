@@ -11,6 +11,8 @@ set rtp+=/opt/homebrew/opt/fzf
 :nmap ,t :w\|:!groovy %<CR>
 :nmap ,b :w\|:!bash %<CR>
 
+nnoremap <C-p> :Files<CR>
+
 "This is from a vim.org tip to help break people from the habit of hitting
 "escape when unneeded
 "nmap <Esc> :execute 'wq! ' . bufname(bufnr('%')) . '.p0wned'<CR>
@@ -25,10 +27,6 @@ set encoding=utf-8
 
 set nowrap
 set winwidth=40
-
-au BufRead text set textwidth=70
-au BufRead text set nowrap
-au BufRead xml set nowrap
 
 set wildmenu
 set wildmode=longest,full
