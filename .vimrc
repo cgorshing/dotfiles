@@ -1,4 +1,3 @@
-
 set nocompatible
 
 set rtp+=/opt/homebrew/opt/fzf
@@ -15,19 +14,6 @@ set rtp+=/opt/homebrew/opt/fzf
 "This is from a vim.org tip to help break people from the habit of hitting
 "escape when unneeded
 "nmap <Esc> :execute 'wq! ' . bufname(bufnr('%')) . '.p0wned'<CR>
-
-" vim -b : edit binary using xxd-format!
-	augroup Binary
-	  au!
-	  au BufReadPre  *.mpp let &bin=1
-	  au BufReadPost *.mpp if &bin | %!xxd
-	  au BufReadPost *.mpp set ft=xxd | endif
-	  au BufWritePre *.mpp if &bin | %!xxd -r
-	  au BufWritePre *.mpp endif
-	  au BufWritePost *.mpp if &bin | %!xxd
-	  au BufWritePost *.mpp set nomod | endif
-	augroup END
-"
 
 "Set encoding
 "The console (on Windows) might be cp850 or cp437
